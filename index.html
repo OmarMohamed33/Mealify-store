@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mealify</title>
+    <!-- main style sheet -->
+     <link rel="stylesheet" href="css/main.css ">
+     <!-- for icons style -->
+      <link rel="stylesheet" href="../fontawesome-free-7.2.0-web/css/all.css">
+      <link rel="icon" href="assets/favicon.png">
+      <!-- media query style -->
+      <link rel="stylesheet" href="./css/media.css">
+      <!-- darkmode style sheet -->
+       <link rel="stylesheet" href="./css/dark-mode.css ">
+</head>
+<body>
+
+
+<!--    navbar     -->
+<nav>
+    <div class="container">
+        <h1 class="logo"><a href="index.html">Mealify</a></h1>
+       <ul class="navlinks" id="navlinks"> 
+        <li class="close-icon">
+            <a href="index.html"><i class="fa-solid fa-xmark"></i></a>
+        </li>
+        <li><a href="#home" class="home-link">Home</a></li>
+        <li><a href="#chefs" class="chefs-link">Chefs</a></li>
+        <li><a href="#gallary" class="gallary-link">Gallary</a></li>
+        <li><a href="#contact" class="contact-link">Contact</a></li>
+          
+    </ul>    
+        <div class="mode">
+            <label for="mode">
+                <i class="fa-solid fa-moon dark"></i>
+            </label>
+            <label for="mode">
+                <i class="fa-regular fa-sun light"></i>
+            </label>
+            <input type="checkbox" id="mode" hidden aria-hidden>
+        </div>
+        <a href="#navlinks" class="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+        </a>
+    </div>
+</nav>
+<!-- header section -->
+<header class="section-bg">
+    <div class="container">
+        <picture>
+            <img src="./assets/hero-img.png" alt="hero-img">
+        </picture>
+        <div class="header-content">
+            <h2>Enjoy your Healthy <br>Delicious Food</h2>
+            <p>Experience the art of fine dining at home with chef-inspired meals.</p>
+            <div class="buttons-group">
+                <a href="#contact" class="btn btn-main">Book a table</a>
+                <a href="https://youtube.com" class="video-btn">
+                    <div class="icon">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                    watch a video
+                </a>
+            </div>
+        
+        </div>
+    </div>
+
+</header>
+<!-- chefs section -->
+ <section id="chefs" class="chefs">
+    <div class="container">
+        <div class="main-title">
+            <h2>chefs</h2>
+            <p>our <span>Professional</span> chefs</p>
+        </div>
+
+        <div class="chefs-cards">
+            <div class="chef-card">
+                <picture>
+                    <img src="./assets/chefs/chefs-1.jpg" alt="chefs-1">
+                </picture>
+                 <div class="card-content">
+                        <h3>Walter White</h3>
+                        <span>Master chef</span>
+                        <p>MasterChef is a competitive cooking show format created by Franc Roddam. It first aired in the UK in 1990 on BBC One.
+                          </p>
+                    </div>
+                    <ul class="social-box">
+                        <li><a href="www.facebook.com" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="www.twitter.com" target="_blank"><i class="fa-brands fa-twitter"></i></a></li>
+                        <li><a href="wwww.instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="www.linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
+                    </ul>
+            </div>
+               <div class="chef-card">
+                <picture>
+                    <img src="./assets/chefs/chefs-2.jpg" alt="chefs-2">
+                                  </picture>
+                  <div class="card-content">
+                        <h3>Sarah Jhonson</h3>
+                        <span>Patissier</span>
+                        <p>A patissier (pastry chef) is a professional chef specializing in pastries, desserts, breads, and other baked goods.
+
+                          </p>
+                    </div>
+                       <ul class="social-box">
+                        <li><a href="www.facebook.com" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="www.twitter.com" target="_blank"><i class="fa-brands fa-twitter"></i></a></li>
+                        <li><a href="wwww.instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="www.linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
+                    </ul>
+            </div>
+              <div class="chef-card">
+                <picture>
+                    <img src="./assets/chefs/chefs-3.jpg" alt="chefs-3">
+                                   </picture>
+                                    <div class="card-content">
+                        <h3>william Anderson</h3>
+                        <span>cook</span>
+                        <p>Prepares food by following recipes and instructions. Often referred to as a line cook or prep cook.
+
+                          </p>
+                    </div>
+                       <ul class="social-box">
+                        <li><a href="www.facebook.com" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="www.twitter.com" target="_blank"><i class="fa-brands fa-twitter"></i></a></li>
+                        <li><a href="wwww.instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="www.linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
+                    </ul>
+            </div>
+            
+        </div>
+    </div>
+ </section>
+<!-- gallary section -->
+    <section id="gallary" class="gallary section-bg">
+        <div class="container">
+            <div class="main-title">
+                <h2>Gallary</h2>
+                <p>check <span>our gallary</span> </p>
+            </div>
+        <div class="gallary-images">
+            <picture class="pizza">
+                <img src="./assets/gallery/meal-1.jpg" alt="meal-1">
+                <div class="layer">
+                    <h2 class="meal-name">pizza</h2>
+                    <p>A beloved Italian dish made of a baked flatbread topped with tomato </p>
+                </div>
+            </picture>
+            <picture class="pizza-slices">
+                    <img src="./assets/gallery/meal-4.jpg" alt="meal-4">
+                <div class="layer">
+                    <h2 class="meal-name">pizza-slices</h2>
+                    <p> Individual triangular or square portions of a pizza    </p>
+                </div>
+            </picture>
+            <picture class="burger">
+                            <img src="./assets/gallery/meal-3.jpg" alt="meal-3">
+                <div class="layer">
+                    <h2 class="meal-name">burger</h2>
+                    <p> flavorful stack of meat (or veggies), cheese,    </p>
+                </div>
+            </picture>
+            <picture class="fried">
+                            <img src="./assets/gallery/meal-5.jpg" alt="meal-5">
+                <div class="layer">
+                    <h2 class="meal-name">fried </h2>
+                    
+                    <p> is all about crispiness and golden perfection—whether  </p>    
+                </div>
+            </picture>
+            <picture class="omellete">
+                            <img src="./assets/gallery/meal-7.jpg" alt="meal-7">
+                <div class="layer">
+                    <h2 class="meal-name">omellete</h2>
+                    <p> golden fold of eggs, often filled with cheese    </p>
+                </div>
+            </picture>
+            <picture class="kofta">
+                            <img src="./assets/gallery/meal-6.jpg" alt="meal-6">
+                <div class="layer">
+                    <h2 class="meal-name">kofta</h2>
+                    <p> savory dish made of spiced ground meat—often beef p    </p>
+                </div>
+            </picture>
+            <picture class="steak">
+                            <img src="./assets/gallery/meal-2.jpg" alt="meal-2">
+                <div class="layer">
+                    <h2 class="meal-name">steak</h2>
+                    <p> flavorful cut of beef, seared to perfection     </p>
+                </div> 
+            </picture>
+        </div>
+        </div>
+    </section>
+<!-- contact section -->
+ <section id="contact" class="contact">
+    <div class="container">
+         <div class="main-title">
+                <h2>Contact</h2>
+                <p>Need Help ? <span>Contact Us</span> </p>
+            </div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3452.0959008016694!2d31.255844175152326!3d30.091439674899938!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1458400b134111bd%3A0xac8dc31f4db8f769!2s23%20Abbas%20Saleh%2C%20Al%20Izab%2C%20El%20Sharabia%2C%20Cairo%20Governorate%204361346!5e0!3m2!1sen!2seg!4v1773014927416!5m2!1sen!2seg"
+            style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+   <div class="contact-means">
+    <div class="info-card">
+        <div class="icon">
+            <i class="fa-regular fa-map"></i>
+        </div>
+        <div class="content">
+            <h3>Our address</h3>
+            <p>23 abbass saleh street alazab shobra</p>
+        </div>
+    </div>
+      <div class="info-card">
+        <div class="icon">
+<i class="fa-solid fa-envelope"></i>
+        </div>
+        <div class="content">
+            <h3>Email Us</h3>
+       <a href="mailto:contact@example.com?subject=contact us ">contact@example.com</a>
+        </div>
+    </div>
+      <div class="info-card">
+        <div class="icon">
+            <i class="fa-solid fa-phone"></i>
+        </div>
+        <div class="content">
+            <h3>
+Call Us</h3>
+            <a href="tel:+1 5589 55488 55">+1 5589 55488 55</a>
+        </div>
+    </div>
+      <div class="info-card">
+        <div class="icon">
+            <i class="fa-solid fa-share-nodes"></i>
+        </div>
+        <div class="content">
+            <h3>Our address</h3>
+            <p>23 abbass saleh street alazab shobra</p>
+        </div>
+    </div>
+   </div>
+   <form >
+    <div class="name-form">
+        <input type="text" placeholder="yourname">
+        <input type="email" placeholder="your email">
+    </div>
+    <input type="text" placeholder="subject">
+    <textarea placeholder="Message"></textarea>
+    <button class="btn btn-main" type="submit">Send message</button>
+   </form>
+   
+        </div>
+ </section>
+
+ <!-- footer -->
+  <section id="footer" class="footer">
+    <div class="container">
+        <div class="about">
+            <div>
+            <img src="./assets/favicon.png" alt="logo web">
+            <h2 class="logo">Mealify</h2>
+        </div>
+        <p>Mealify is a restaurant landing page that offers a delicious dining experience to its customers.</p>       
+        <h2>Social Media</h2>   
+            <ul class="social-box">
+                        <li><a href="www.facebook.com" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="www.twitter.com" target="_blank"><i class="fa-brands fa-twitter"></i></a></li>
+                        <li><a href="wwww.instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="www.linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
+                    </ul>
+            </div>
+            <div class="subscription">
+                <h2>Subscribe our Newsletter</h2>
+                <p>Don't miss out on our latest menu updates and exclusive offers - join our newsletter today and stay up-to-date with all things Mealify!</p>
+             <div class="sub-box">
+                <input type="email" placeholder="Enter Your Email Address">
+                <button type="submit" class=" btn btn-main">Subscribe</button>
+             </div>
+              <div class="quick-links">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="#">menu</a></li>
+                    <li><a href="#">Promo</a></li>
+                    <li><a href="#">about us</a></li>
+                    <li><a href="#">contact</a></li>
+                    <li><a href="#">testimonial</a></li>
+                    <li><a href="#">Out Parteners</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="contact-details">
+                <h2>Get In Touch</h2>
+                <ul>
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p>23 abbass saleh street alazab shobra</p>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <a href="mailto:contact@example.com?subject=contact us">contact@example.com</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <a href="tel:+1 5589 55488 55">+1 5589 55488 55</a>
+                    </li>
+                </ul>
+            </div>
+           
+    </div>
+  </section>
+ 
+</body>
+</html>

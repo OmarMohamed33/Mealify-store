@@ -1,0 +1,234 @@
+/* navbar */
+
+@media screen and (max-width:1200px){
+    .menu-icon{
+        display:block;
+        }
+        nav ul{
+            transform: translateX(100%);
+            background-color: #fff;
+            position: absolute;
+             flex-direction: column;
+             width: 350px;
+             top: 0;
+             right: 0;
+             height: 100%;
+             padding-inline: 10px;
+             gap: 0;
+        }
+       
+        nav ul li {
+            padding-block: 20px;
+        }
+        nav ul li.close-icon{
+    display: block;
+
+        }
+        nav .mode{
+            margin-left: auto;
+            margin-right: 250px;
+        }
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+/* body */
+@media screen and (max-width:1400px)
+{
+.container{
+    max-width: 1140px;
+}    
+}
+@media screen and (max-width:1200px)
+{
+.container{
+    max-width:960px;
+}    
+}
+@media screen and (max-width:992px)
+{
+.container{
+    max-width: 720px;
+}    
+}
+@media screen and (max-width:768px)
+{
+.container{
+    max-width: 540px;
+}    
+}
+@media screen and (max-width:576px)
+{
+.container{
+    padding-inline: 15px;
+}    
+}
+
+
+
+
+/* header */
+
+@media screen and (min-width:1400px)
+{
+ header  {
+    min-height:100vh;
+}    
+}
+
+
+
+@media screen and (max-width:992px)
+{
+header .container{
+flex-direction: column;
+justify-content: center;
+align-items: center;
+} 
+
+header .container>*{
+   width: 100% ;
+   text-align: center; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  flex-direction: column;
+}
+
+header .container .header-content{
+    margin-top: 20px;
+}
+header .btn-main{
+    --border-radius:100vh;
+}
+}
+
+
+@media screen and (max-width:400px)
+{
+.container{
+    flex-direction: column;
+}    
+}
+
+/* chefs */
+@media screen and (max-width: 992px) {
+    .chefs-cards .chef-card{
+        width: calc(calc(100% - var(--gap) )/2);
+    }
+}
+    
+
+@media screen and (max-width: 768px) {
+    .chefs-cards .chef-card{
+        width: 100%;
+    }
+}
+
+
+
+
+/* gallary */
+@media screen and (max-width: 1400px) {
+   .gallary-images{
+    height: 1025px;
+   }
+}
+@media screen and (max-width: 1200px) {
+   .gallary-images{
+    height: 860px;
+   }
+}
+@media screen and (max-width: 992px) {
+   .gallary-images{
+    height: 1400px;
+   }
+   .gallary-images picture{
+     width: calc(calc(100% - var(--gap) )/2);
+   }
+.gallary .pizza{
+    order: 1;
+}
+.gallary .burger{
+    order: 2;
+}
+.gallary .fried{
+    order: 6;
+}
+.gallary .omellete{
+    order: 4;
+}
+.gallary .kofta{
+    order: 7;
+}
+.gallary .pizza-slices{
+    order: 3;
+}
+.gallary .steak{
+    order: 5;
+}
+}
+@media screen and (max-width: 768px) {
+   .gallary-images{
+    height: auto;
+   }
+   .gallary-images picture{
+    width: 100%;
+   }
+}
+
+
+
+
+/* contact */
+
+@media screen and (max-width:992px) {
+    .contact .name-form input{
+        width: 100%;
+    }
+    
+}
+
+
+@media screen and (max-width:768px) {
+    .contact .contact-means .info-card{
+        width: 100%;
+    }
+    
+}
+/* footer */
+@media screen and (max-width:1200px) {
+.footer :is(.about,.contact-details){
+    width: calc(calc(100% - var(--gap)*2)/2);
+    order: 1;
+
+}
+
+
+.footer :is(.subscription){
+    width: 100%;
+    order: 2;
+}
+    
+}
+
+
+@media screen and (max-width:768px) {
+.footer :is(.about,.contact-details,.subscription){
+    width: 100%;
+    order: 0;
+
+}
+
+
+    
+}
